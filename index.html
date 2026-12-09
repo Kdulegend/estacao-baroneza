@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estação Baroneza | Espaço para Casamentos, 15 Anos e Eventos em Salto/SP</title>
+<meta name="description" content="Estação Baroneza: espaço para casamentos, 15 anos, eventos corporativos e festas em Salto/SP. Capela, salões com lustres, jardins com palmeiras e buffet próprio para até 600 convidados. Agende sua visita pelo WhatsApp.">
+<meta property="og:title" content="Estação Baroneza | Espaço para Eventos em Salto/SP">
+<meta property="og:description" content="Casamentos, 15 anos e eventos corporativos com estrutura premium e decoração completa. Agende sua visita.">
+<meta property="og:image" content="assets/img/fachada-entardecer.jpg">
+<meta name="theme-color" content="#17110d">
+<link rel="icon" href="assets/img/ic-estrutura-gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Pinyon+Script&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#17110d; --noite-2:#221912; --madeira:#3a281c;
+  --creme:#f6efe3; --creme-2:#efe4d2; --papel:#fbf7f0;
+  --ouro:#b8925a; --ouro-claro:#e2c896; --tijolo:#c8713f;
+  --tinta:#2a1f17; --cinza:#6f6256;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --script:'Pinyon Script',cursive; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --raio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tinta);background:var(--papel);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro)}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.05;letter-spacing:-.01em}
+.h2 em{font-style:italic;color:var(--ouro)}
+.lead{font-size:1.06rem;color:var(--cinza);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:transform .25s,background .25s,color .25s,box-shadow .25s;cursor:pointer;border:0}
+.btn--ouro{background:var(--ouro);color:var(--noite)}
+.btn--ouro:hover{background:var(--ouro-claro);transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(184,146,90,.7)}
+.btn--linha{border:1px solid rgba(226,200,150,.45);color:var(--creme)}
+.btn--linha:hover{border-color:var(--ouro-claro);background:rgba(226,200,150,.08)}
+.btn svg{width:18px;height:18px}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,transform .35s,padding .35s;padding:1.1rem 0}
+.nav.solid{background:rgba(23,17,13,.92);backdrop-filter:blur(10px);padding:.6rem 0;box-shadow:0 1px 0 rgba(226,200,150,.12)}
+.nav.hide{transform:translateY(-100%)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.nav-logo img{height:66px;width:auto;transition:height .35s}
+.nav.solid .nav-logo img{height:50px}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--creme);text-decoration:none;font-size:.88rem;letter-spacing:.04em;opacity:.85;transition:opacity .2s,color .2s}
+.nav-links a:hover{opacity:1;color:var(--ouro-claro)}
+.nav .btn{padding:.7rem 1.2rem;font-size:.85rem}
+.burger{display:none;background:none;border:0;color:var(--creme);width:42px;height:42px;cursor:pointer}
+@media (max-width:900px){
+  .nav-links{position:fixed;inset:0;background:var(--noite);flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:opacity .3s}
+  .nav-links a{font-family:var(--serif);font-size:2rem}
+  .nav.open .nav-links{opacity:1;pointer-events:auto}
+  .burger{display:block;position:relative;z-index:2}
+  .nav .btn{display:none}
+}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;background:var(--noite);color:var(--creme);display:grid;align-items:center;overflow:hidden;padding:8rem 0 4rem}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 75% 40%,rgba(200,113,63,.22),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(184,146,90,.14),transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,6.4vw,5.6rem);line-height:.98;letter-spacing:-.015em;margin:1.2rem 0 1.6rem}
+.hero h1 .script{font-family:var(--script);font-weight:400;color:var(--ouro-claro);font-size:1.15em;line-height:.8;display:inline-block;transform:translateY(.08em)}
+.hero p.lead{color:rgba(246,239,227,.72)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+
+/* painel de embarque (flip) */
+.painel{display:inline-flex;align-items:center;gap:1rem;background:#0e0a07;border:1px solid rgba(226,200,150,.18);border-radius:12px;padding:.7rem 1rem;box-shadow:inset 0 2px 10px rgba(0,0,0,.6)}
+.painel-rotulo{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;color:var(--ouro);text-transform:uppercase;line-height:1.3}
+.flip{display:flex;gap:3px}
+.flip span{position:relative;width:1.35rem;height:1.9rem;background:linear-gradient(#2a211a 0 49%,#1d1712 51%);border-radius:3px;color:var(--ouro-claro);font-family:var(--mono);font-size:1.05rem;display:grid;place-items:center;box-shadow:0 1px 0 rgba(255,255,255,.04) inset}
+.flip span::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.65)}
+.flip span.vira{animation:vira .32s ease-in-out}
+@keyframes vira{0%{transform:rotateX(0)}50%{transform:rotateX(90deg);filter:brightness(.6)}100%{transform:rotateX(0)}}
+
+.hero-grid>*{min-width:0}
+.hero-foto{position:relative;justify-self:end;width:min(440px,100%)}
+.arco{border-radius:999px 999px var(--raio) var(--raio);overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);outline:1px solid rgba(226,200,150,.35);outline-offset:10px}
+.arco img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.hero-foto:hover .arco img{transform:scale(1)}
+.hero-selo{position:absolute;left:-2.6rem;bottom:2.4rem;background:var(--creme);color:var(--tinta);border-radius:14px;padding:1rem 1.2rem;box-shadow:0 20px 40px -18px rgba(0,0,0,.7);display:flex;gap:.8rem;align-items:center}
+.hero-selo strong{font-family:var(--serif);font-size:2.2rem;line-height:1;font-weight:600}
+.hero-selo small{display:block;font-size:.75rem;color:var(--cinza);line-height:1.35}
+.estrelas{color:var(--ouro);letter-spacing:2px;font-size:.8rem}
+.hero-mini{position:absolute;right:-1.4rem;top:-1.6rem;width:150px;border-radius:12px;overflow:hidden;border:5px solid var(--noite);box-shadow:0 20px 40px -18px rgba(0,0,0,.8)}
+.hero-mini img{aspect-ratio:4/5;object-fit:cover}
+@media (max-width:900px){
+  .hero{padding-top:7rem}
+  .hero-grid{grid-template-columns:1fr;gap:3.2rem}
+  .hero-foto{justify-self:center;width:min(360px,86%)}
+  .hero-selo{left:-1.2rem}
+  .hero-mini{width:110px;right:-1rem}
+}
+@media (max-width:480px){.painel{gap:.6rem;padding:.55rem .6rem}.flip{gap:2px}.flip span{width:1.08rem;height:1.6rem;font-size:.85rem}.painel-rotulo{font-size:.56rem}}
+
+/* números */
+.numeros{background:var(--noite-2);color:var(--creme);border-top:1px solid rgba(226,200,150,.12)}
+.numeros ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.numeros li{padding:2rem 1.2rem;text-align:center;border-left:1px solid rgba(226,200,150,.12)}
+.numeros li:first-child{border-left:0}
+.numeros b{display:block;font-family:var(--serif);font-weight:500;font-size:2.4rem;line-height:1;color:var(--ouro-claro)}
+.numeros span{font-size:.82rem;color:rgba(246,239,227,.65);letter-spacing:.03em}
+@media (max-width:700px){.numeros ul{grid-template-columns:1fr 1fr}.numeros li:nth-child(3){border-left:0}.numeros li{border-top:1px solid rgba(226,200,150,.12)}}
+
+section{position:relative}
+.sec{padding:clamp(5rem,10vw,8rem) 0}
+
+/* ESPAÇO */
+.espaco-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.espaco-fotos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.espaco-fotos figure{border-radius:var(--raio);overflow:hidden}
+.espaco-fotos figure:first-child{margin-top:3.5rem}
+.espaco-fotos img{width:100%;aspect-ratio:9/14;object-fit:cover;transition:transform .8s}
+.espaco-fotos figure:hover img{transform:scale(1.05)}
+.espaco-fotos figcaption{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);padding:.6rem .2rem 0;background:var(--papel)}
+.ambientes{list-style:none;margin-top:2.2rem;border-top:1px solid var(--creme-2)}
+.ambientes li{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--creme-2);align-items:baseline}
+.ambientes .nome{font-family:var(--serif);font-size:1.35rem;font-weight:500}
+.ambientes .cap{font-family:var(--mono);font-size:.78rem;color:var(--ouro);white-space:nowrap}
+@media (max-width:900px){.espaco-grid{grid-template-columns:1fr}.espaco-fotos{order:-1}}
+
+/* EVENTOS */
+.eventos{background:var(--creme)}
+.eventos-topo{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{position:relative;border-radius:var(--raio);overflow:hidden;min-height:520px;color:var(--creme);display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;text-decoration:none}
+.card img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,17,13,0) 30%,rgba(23,17,13,.92) 88%)}
+.card:hover img.bg{transform:scale(1.06)}
+.card-corpo{padding:1.6rem}
+.card .icone{width:64px;height:64px;margin-bottom:.9rem;background:rgba(23,17,13,.55);border:1px solid rgba(226,200,150,.35);border-radius:50%;padding:7px;backdrop-filter:blur(6px)}
+.card h3{font-family:var(--serif);font-weight:500;font-size:1.9rem;line-height:1.05}
+.card p{font-size:.9rem;color:rgba(246,239,227,.78);margin:.5rem 0 1rem}
+.card .link{font-size:.82rem;font-weight:600;color:var(--ouro-claro);display:inline-flex;gap:.4rem;align-items:center}
+.card .link::after{content:"→";transition:transform .25s}
+.card:hover .link::after{transform:translateX(4px)}
+@media (max-width:1050px){.cards{grid-template-columns:1fr 1fr}.card{min-height:440px}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}.card{min-height:400px}}
+
+/* JORNADA (painel de embarques) */
+.jornada{background:var(--noite);color:var(--creme);overflow:hidden}
+.jornada .lead{color:rgba(246,239,227,.68)}
+.board{margin-top:3rem;background:#0e0a07;border:1px solid rgba(226,200,150,.15);border-radius:20px;padding:1.2rem;box-shadow:inset 0 4px 20px rgba(0,0,0,.6)}
+.board-head,.board-row{display:grid;grid-template-columns:90px 1.2fr 2fr 140px;gap:1rem;align-items:center;padding:.9rem 1rem}
+.board-head{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;color:var(--ouro);text-transform:uppercase;border-bottom:1px dashed rgba(226,200,150,.2)}
+.board-row{border-bottom:1px solid rgba(226,200,150,.08);transition:background .3s}
+.board-row:last-child{border-bottom:0}
+.board-row:hover{background:rgba(226,200,150,.05)}
+.board-row .num{font-family:var(--mono);color:var(--ouro-claro);font-size:1.1rem}
+.board-row .dest{font-family:var(--serif);font-size:1.5rem;font-weight:500}
+.board-row .desc{font-size:.9rem;color:rgba(246,239,227,.68)}
+.status{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .6rem;border-radius:6px;text-align:center;border:1px solid rgba(226,200,150,.3);color:var(--ouro-claro)}
+.status.agora{background:var(--ouro);color:var(--noite);border-color:var(--ouro);animation:pisca 2.4s infinite}
+@keyframes pisca{50%{opacity:.55}}
+@media (max-width:760px){
+  .board-head{display:none}
+  .board-row{grid-template-columns:50px 1fr;grid-template-areas:"n d" "n x" "n s";row-gap:.3rem}
+  .board-row .num{grid-area:n;align-self:start}.board-row .dest{grid-area:d}.board-row .desc{grid-area:x}.board-row .status{grid-area:s;justify-self:start}
+}
+
+/* ESTRUTURA */
+.estrutura-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.estrutura-foto{position:sticky;top:6rem;border-radius:var(--raio);overflow:hidden}
+.estrutura-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.estrutura-foto .tag{position:absolute;left:1rem;bottom:1rem;background:rgba(23,17,13,.78);color:var(--creme);backdrop-filter:blur(6px);padding:.6rem .9rem;border-radius:10px;font-size:.8rem}
+.inclusos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.4rem}
+.incluso{background:#fff;border:1px solid var(--creme-2);border-radius:14px;padding:1.3rem;transition:border-color .3s,transform .3s}
+.incluso:hover{border-color:var(--ouro);transform:translateY(-3px)}
+.incluso h4{font-family:var(--serif);font-size:1.3rem;font-weight:600;line-height:1.15;margin-bottom:.35rem}
+.incluso p{font-size:.88rem;color:var(--cinza)}
+.incluso .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--ouro);text-transform:uppercase}
+@media (max-width:900px){.estrutura-grid{grid-template-columns:1fr}.estrutura-foto{position:relative;top:0}}
+@media (max-width:520px){.inclusos{grid-template-columns:1fr}}
+
+/* GALERIA */
+.galeria{background:var(--creme)}
+.galeria-topo{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.4rem}
+.masonry{columns:4 240px;column-gap:1rem}
+@media (max-width:600px){.masonry{columns:2;column-gap:.6rem}.masonry button{margin-bottom:.6rem}}
+.masonry button{all:unset;display:block;cursor:zoom-in;margin-bottom:1rem;border-radius:14px;overflow:hidden;break-inside:avoid;position:relative}
+.masonry button:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+.masonry img{width:100%;transition:transform .8s,filter .4s}
+.masonry button:hover img{transform:scale(1.04);filter:brightness(1.05)}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(14,10,7,.94);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:4vh 4vw}
+.lightbox.on{opacity:1;pointer-events:auto}
+.lightbox img{max-height:88vh;max-width:92vw;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb-btn{position:absolute;background:rgba(246,239,227,.1);border:1px solid rgba(246,239,227,.2);color:var(--creme);width:48px;height:48px;border-radius:50%;font-size:1.3rem;cursor:pointer;display:grid;place-items:center}
+.lb-btn:hover{background:rgba(246,239,227,.2)}
+.lb-x{top:1.4rem;right:1.4rem}.lb-p{left:1.4rem;top:50%}.lb-n{right:1.4rem;top:50%}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,5rem)}
+details{border-bottom:1px solid var(--creme-2);padding:1.2rem 0}
+details:first-child{border-top:1px solid var(--creme-2)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:var(--serif);font-size:1.35rem;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);color:var(--ouro);font-size:1.4rem;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--cinza);margin-top:.7rem;max-width:60ch}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr}}
+
+/* BILHETE */
+.visita{background:var(--noite);color:var(--creme);overflow:hidden}
+.visita::before{content:"";position:absolute;inset:0;background:url(assets/img/portal-noite.jpg) center/cover;opacity:.18;filter:blur(2px)}
+.visita .wrap{position:relative}
+.visita-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.visita .lead{color:rgba(246,239,227,.72)}
+.contatos{list-style:none;margin-top:2rem;display:grid;gap:.9rem}
+.contatos li{display:flex;gap:.8rem;align-items:flex-start;font-size:.95rem;color:rgba(246,239,227,.85)}
+.contatos svg{flex:none;width:20px;height:20px;color:var(--ouro-claro);margin-top:.15rem}
+.contatos a{text-decoration:none;border-bottom:1px solid rgba(226,200,150,.35)}
+.contatos a:hover{color:var(--ouro-claro)}
+.bilhete{display:grid;grid-template-columns:1fr 150px;background:var(--creme);color:var(--tinta);border-radius:20px;position:relative;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.bilhete::before,.bilhete::after{content:"";position:absolute;right:150px;width:28px;height:28px;border-radius:50%;background:var(--noite);transform:translateX(50%)}
+.bilhete::before{top:-14px}.bilhete::after{bottom:-14px}
+.bilhete-main{padding:2rem;border-right:2px dashed rgba(42,31,23,.18)}
+.bilhete-topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.4rem}
+.bilhete-topo img{height:64px;width:auto}
+.bilhete h3{font-family:var(--serif);font-size:1.7rem;font-weight:600;line-height:1.1}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.campo{display:flex;flex-direction:column;gap:.3rem}
+.campo.full{grid-column:1/-1}
+.campo label{font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza)}
+.campo input,.campo select{font:inherit;font-size:.98rem;padding:.75rem .9rem;border:1px solid #dccfbb;border-radius:10px;background:#fff;color:var(--tinta)}
+.campo input:focus,.campo select:focus{outline:2px solid var(--ouro);border-color:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:.86rem;color:var(--tinta);padding:.5rem .9rem;border:1px solid #dccfbb;border-radius:999px;cursor:pointer;transition:all .2s;background:#fff}
+.chips input:checked+label{background:var(--noite);color:var(--ouro-claro);border-color:var(--noite)}
+.chips input:focus-visible+label{outline:2px solid var(--ouro)}
+.bilhete .btn{margin-top:1.4rem;width:100%;justify-content:center;background:var(--noite);color:var(--ouro-claro)}
+.bilhete .btn:hover{background:var(--madeira)}
+.canhoto{padding:2rem 1rem;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;gap:1rem}
+.canhoto .eyebrow{writing-mode:vertical-rl;transform:rotate(180deg)}
+.canhoto .cod{font-family:var(--mono);font-size:.8rem;color:var(--tinta)}
+.barras{width:70px;height:120px;background:repeating-linear-gradient(0deg,var(--tinta) 0 2px,transparent 2px 5px,var(--tinta) 5px 6px,transparent 6px 9px,var(--tinta) 9px 12px,transparent 12px 14px)}
+@media (max-width:900px){.visita-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.bilhete{grid-template-columns:1fr}.bilhete::before,.bilhete::after,.canhoto{display:none}.bilhete-main{border-right:0}.campos{grid-template-columns:1fr}}
+
+/* RODAPÉ */
+.rodape{background:#0e0a07;color:rgba(246,239,227,.7);padding:3.5rem 0 2rem;font-size:.88rem}
+.rodape .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
+.rodape img{height:70px;width:auto}
+.rodape nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+.rodape a{text-decoration:none}.rodape a:hover{color:var(--ouro-claro)}
+.rodape .base{width:100%;border-top:1px solid rgba(226,200,150,.1);padding-top:1.4rem;margin-top:1rem;font-size:.78rem;color:rgba(246,239,227,.45)}
+
+/* WhatsApp flutuante */
+.wpp{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .25s}
+.wpp:hover{transform:scale(1.08)}
+.wpp svg{width:30px;height:30px}
+
+/* revelar */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="nav-logo" href="#topo" aria-label="Estação Baroneza, início"><img src="assets/img/logo-light.png" alt="Estação Baroneza, Espaço de Eventos" width="288" height="205"></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="#espaco">O espaço</a></li>
+      <li><a href="#eventos">Eventos</a></li>
+      <li><a href="#estrutura">Estrutura</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#visita">Visita</a></li>
+    </ul>
+    <a class="btn btn--ouro" href="#visita">Agendar visita</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="painel" aria-live="polite">
+        <span class="painel-rotulo">Próxima<br>parada</span>
+        <div class="flip" id="flip" aria-label="Casamento"></div>
+      </div>
+      <h1>O seu grande dia tem <span class="script">endereço</span> em Salto</h1>
+      <p class="lead">Capela com lustres de cristal, salões iluminados, alameda de palmeiras e jardins para a festa ao ar livre. Na Estação Baroneza você recebe de 50 a 600 convidados com estrutura premium e decoração completa.</p>
+      <div class="hero-ctas">
+        <a class="btn btn--ouro" href="#visita">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          Agendar uma visita</a>
+        <a class="btn btn--linha" href="#espaco">Conhecer o espaço</a>
+      </div>
+    </div>
+    <div class="hero-foto rv">
+      <div class="arco"><img src="assets/img/fachada-entardecer.jpg" alt="Fachada da Estação Baroneza ao entardecer, com janelas em ferro trabalhado iluminadas" width="750" height="1000" fetchpriority="high"></div>
+      <div class="hero-mini"><img src="assets/img/portal-noite.jpg" alt="Portal de entrada da Estação Baroneza à noite, entre palmeiras" width="500" height="640"></div>
+      <div class="hero-selo">
+        <strong>4,7</strong>
+        <div><span class="estrelas" aria-hidden="true">★★★★★</span><small>347 avaliações<br>no Google</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="numeros">
+  <ul class="wrap">
+    <li><b>5.127 m²</b><span>de áreas internas e externas</span></li>
+    <li><b>600</b><span>convidados de capacidade</span></li>
+    <li><b>1</b><span>evento por dia, só o seu</span></li>
+    <li><b>Salto/SP</b><span>pertinho de Itu e Indaiatuba</span></li>
+  </ul>
+</div>
+
+<section class="sec" id="espaco">
+  <div class="wrap espaco-grid">
+    <div class="rv">
+      <p class="eyebrow">O espaço</p>
+      <h2 class="h2">Cada canto pensado para <em>virar foto</em></h2>
+      <p class="lead" style="margin-top:1.2rem">Da chegada pela alameda de palmeiras até a última música na pista, os ambientes se completam: cerimônia na capela ou no jardim, recepção no salão com lustres e brinde no deck ao ar livre.</p>
+      <ul class="ambientes">
+        <li><span class="nome">Salão principal</span><span class="cap">até 400 lugares</span></li>
+        <li><span class="nome">Capela e espaço ecumênico</span><span class="cap">climatizada</span></li>
+        <li><span class="nome">Deck de madeira ao ar livre</span><span class="cap">150 lugares</span></li>
+        <li><span class="nome">Gazebo climatizado</span><span class="cap">120 lugares</span></li>
+        <li><span class="nome">Salão de vidro, jardins e esplanada</span><span class="cap">cerimônia ao ar livre</span></li>
+        <li><span class="nome">Suíte e spa da noiva</span><span class="cap">para o making of</span></li>
+      </ul>
+    </div>
+    <div class="espaco-fotos rv">
+      <figure><img src="assets/img/alameda-palmeiras.jpg" alt="Alameda de palmeiras com piso de tijolos na entrada da Estação Baroneza" width="500" height="889" loading="lazy"><figcaption>A alameda de chegada</figcaption></figure>
+      <figure><img src="assets/img/capela-noiva.jpg" alt="Noiva na capela de tijolos com bancos de madeira e lustres de cristal" width="750" height="1000" loading="lazy"><figcaption>A capela</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec eventos" id="eventos">
+  <div class="wrap">
+    <div class="eventos-topo rv">
+      <div>
+        <p class="eyebrow">Eventos que recebemos</p>
+        <h2 class="h2">Um cenário, <em>muitas histórias</em></h2>
+      </div>
+      <p class="lead">Escolha o seu tipo de evento e fale direto com a nossa equipe, já com a mensagem pronta.</p>
+    </div>
+    <div class="cards">
+      <a class="card rv" href="#" data-wpp="Olá! Vim pelo site e gostaria de um orçamento para o meu casamento na Estação Baroneza.">
+        <img class="bg" src="assets/img/casal-jardim.jpg" alt="" loading="lazy">
+        <div class="card-corpo">
+          <img class="icone" src="assets/img/ic-cerimonia-light.png" alt="" width="220" height="220">
+          <h3>Casamentos</h3>
+          <p>Cerimônia e festa no mesmo lugar, com capela, jardim e suíte da noiva.</p>
+          <span class="link">Pedir orçamento</span>
+        </div>
+      </a>
+      <a class="card rv" href="#" data-wpp="Olá! Vim pelo site e gostaria de um orçamento para uma festa de 15 anos na Estação Baroneza.">
+        <img class="bg" src="assets/img/debutante.jpg" alt="" loading="lazy">
+        <div class="card-corpo">
+          <img class="icone" src="assets/img/ic-palco-light.png" alt="" width="220" height="220">
+          <h3>15 anos</h3>
+          <p>Palco com telão, pista iluminada e cenários para a debutante brilhar.</p>
+          <span class="link">Pedir orçamento</span>
+        </div>
+      </a>
+      <a class="card rv" href="#" data-wpp="Olá! Vim pelo site e gostaria de um orçamento para um evento corporativo na Estação Baroneza.">
+        <img class="bg" src="assets/img/buffet.jpg" alt="" loading="lazy">
+        <div class="card-corpo">
+          <img class="icone" src="assets/img/ic-festas-light.png" alt="" width="220" height="220">
+          <h3>Corporativo</h3>
+          <p>Confraternizações, lançamentos e premiações com buffet e estacionamento amplo.</p>
+          <span class="link">Pedir orçamento</span>
+        </div>
+      </a>
+      <a class="card rv" href="#" data-wpp="Olá! Vim pelo site e gostaria de um orçamento para uma festa de aniversário na Estação Baroneza.">
+        <img class="bg" src="assets/img/festa-infantil.jpg" alt="" loading="lazy">
+        <div class="card-corpo">
+          <img class="icone" src="assets/img/ic-estrutura-light.png" alt="" width="220" height="220">
+          <h3>Aniversários</h3>
+          <p>Festas infantis e adultas com espaço de sobra para decoração temática.</p>
+          <span class="link">Pedir orçamento</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec jornada">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Painel de embarque</p>
+      <h2 class="h2">Do primeiro contato <em>ao grande dia</em></h2>
+      <p class="lead" style="margin-top:1rem">Uma estação merece um itinerário. Veja como funciona a sua jornada com a gente.</p>
+    </div>
+    <div class="board rv" role="table" aria-label="Etapas do seu evento">
+      <div class="board-head" role="row"><span role="columnheader">Etapa</span><span role="columnheader">Destino</span><span role="columnheader">O que acontece</span><span role="columnheader">Status</span></div>
+      <div class="board-row" role="row"><span class="num" role="cell">01</span><span class="dest" role="cell">Visita guiada</span><span class="desc" role="cell">Você conhece os salões, a capela e os jardins pessoalmente, no horário que combinar com a equipe.</span><span class="status agora" role="cell">Embarque</span></div>
+      <div class="board-row" role="row"><span class="num" role="cell">02</span><span class="dest" role="cell">Proposta sob medida</span><span class="desc" role="cell">Montamos o orçamento conforme a data, o número de convidados e o estilo do seu evento.</span><span class="status" role="cell">Confirmado</span></div>
+      <div class="board-row" role="row"><span class="num" role="cell">03</span><span class="dest" role="cell">Planejamento</span><span class="desc" role="cell">Cardápio, decoração e alinhamento com a coordenação para que nada fique de fora.</span><span class="status" role="cell">No horário</span></div>
+      <div class="board-row" role="row"><span class="num" role="cell">04</span><span class="dest" role="cell">O grande dia</span><span class="desc" role="cell">Equipe de produção, limpeza e segurança cuidando de tudo enquanto você aproveita.</span><span class="status" role="cell">Destino final</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="estrutura">
+  <div class="wrap estrutura-grid">
+    <div class="estrutura-foto rv">
+      <img src="assets/img/mesa-doces.jpg" alt="Mesa de doces com bolo branco e decoração azul em festa de 15 anos" width="500" height="888" loading="lazy">
+      <span class="tag">Estrutura premium + decoração completa</span>
+    </div>
+    <div>
+      <div class="rv">
+        <p class="eyebrow">Estrutura</p>
+        <h2 class="h2">Tudo pronto para você <em>só aproveitar</em></h2>
+        <p class="lead" style="margin-top:1rem">Menos fornecedores para coordenar e mais tranquilidade para o seu evento.</p>
+      </div>
+      <div class="inclusos">
+        <div class="incluso rv"><span class="k">Gastronomia</span><h4>Cozinha e buffet próprios</h4><p>Cardápios tradicionais e internacionais, adaptáveis ao seu gosto.</p></div>
+        <div class="incluso rv"><span class="k">Mobiliário</span><h4>Cadeiras Tiffany e lounges</h4><p>400 cadeiras Tiffany, 144 poltronas e mesas redondas para montar o seu layout.</p></div>
+        <div class="incluso rv"><span class="k">Segurança</span><h4>Gerador de 80 kW</h4><p>Energia garantida durante toda a festa, além de reservatório de água próprio.</p></div>
+        <div class="incluso rv"><span class="k">Equipe</span><h4>Coordenação no dia</h4><p>Produção, limpeza, segurança e sinalização da estrada até a entrada.</p></div>
+        <div class="incluso rv"><span class="k">Chegada</span><h4>Charrete com cavalos</h4><p>Uma entrada inesquecível para a noiva, pela alameda de palmeiras.</p></div>
+        <div class="incluso rv"><span class="k">Conforto</span><h4>Estacionamento e acessibilidade</h4><p>Estacionamento amplo e banheiros acessíveis para todos os convidados.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec galeria" id="galeria">
+  <div class="wrap">
+    <div class="galeria-topo rv">
+      <div>
+        <p class="eyebrow">Galeria</p>
+        <h2 class="h2">Momentos que já <em>passaram por aqui</em></h2>
+      </div>
+      <a class="btn btn--ouro" href="https://www.instagram.com/estacaobaronezaeventos/" target="_blank" rel="noopener">Ver mais no Instagram</a>
+    </div>
+    <div class="masonry" id="masonry">
+      <button><img src="assets/img/casal-varanda.jpg" alt="Casal abraçado na varanda com gradil de ferro" loading="lazy" width="750" height="1000"></button>
+      <button><img src="assets/img/lustres.jpg" alt="Salão com lustres de ferro e iluminação âmbar" loading="lazy" width="500" height="420"></button>
+      <button><img src="assets/img/entrada-noiva.jpg" alt="Noiva entrando de braço dado com o pai" loading="lazy" width="500" height="889"></button>
+      <button><img src="assets/img/15anos-palco.jpg" alt="Palco de 15 anos com cortina de luzes douradas e telão" loading="lazy" width="500" height="888"></button>
+      <button><img src="assets/img/noiva-veu.jpg" alt="Noiva com véu bordado" loading="lazy" width="750" height="750"></button>
+      <button><img src="assets/img/pista-casamento.jpg" alt="Noivos e convidados celebrando na pista ao ar livre" loading="lazy" width="500" height="888"></button>
+      <button><img src="assets/img/casal-jardim.jpg" alt="Noivos no jardim ao pôr do sol" loading="lazy" width="750" height="1000"></button>
+      <button><img src="assets/img/buffet.jpg" alt="Buffet decorado sob luminárias de cobre" loading="lazy" width="500" height="889"></button>
+      <button><img src="assets/img/portal-noite.jpg" alt="Portal de entrada iluminado à noite" loading="lazy" width="500" height="640"></button>
+      <button><img src="assets/img/debutante.jpg" alt="Debutante com coroa e vestido bordado" loading="lazy" width="500" height="889"></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="duvidas">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow">Dúvidas frequentes</p>
+      <h2 class="h2">Antes de <em>reservar a data</em></h2>
+      <p class="lead" style="margin-top:1rem">Não encontrou sua resposta? Chame no WhatsApp que a equipe responde rapidinho.</p>
+    </div>
+    <div class="rv">
+      <details open><summary>Quantos convidados o espaço comporta?</summary><p>De 50 a 600 convidados. O salão principal recebe até 400 pessoas sentadas, e o deck e o gazebo ampliam as opções de recepção.</p></details>
+      <details><summary>Vocês têm buffet próprio?</summary><p>Sim. A Estação Baroneza tem cozinha e buffet próprios, com cardápios que podem ser adaptados. Também é possível alugar apenas o espaço.</p></details>
+      <details><summary>Posso trazer meus fornecedores?</summary><p>Pode. Não há exclusividade para fotografia, música ou buffet: você escolhe os profissionais que fazem sentido para o seu evento.</p></details>
+      <details><summary>Existe limite de horário para a festa?</summary><p>Não há horário fixo para encerrar, e realizamos apenas um evento por dia, então o espaço é todo seu.</p></details>
+      <details><summary>Como funciona o pagamento?</summary><p>Os valores podem ser parcelados. Na visita a equipe apresenta a proposta completa para a sua data.</p></details>
+      <details><summary>Dá para fazer a cerimônia no local?</summary><p>Sim. Há capela climatizada, espaço ecumênico e jardins para cerimônia ao ar livre.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec visita" id="visita">
+  <div class="wrap visita-grid">
+    <div class="rv">
+      <p class="eyebrow">Agende sua visita</p>
+      <h2 class="h2">Seu bilhete para <em>conhecer a Estação</em></h2>
+      <p class="lead" style="margin-top:1rem">Preencha o bilhete e envie direto para o nosso WhatsApp. A equipe retorna com os horários disponíveis para a visita e a proposta para a sua data.</p>
+      <ul class="contatos">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Estr. do Servidão Santa Terezinha, 14, Salto/SP<br><a href="https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o+Baroneza+Salto+SP" target="_blank" rel="noopener">Abrir no Google Maps</a></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="https://wa.me/5511911212267" target="_blank" rel="noopener">(11) 91121-2267 (WhatsApp)</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><a href="https://www.instagram.com/estacaobaronezaeventos/" target="_blank" rel="noopener">@estacaobaronezaeventos</a></li>
+      </ul>
+    </div>
+    <form class="bilhete rv" id="bilhete" novalidate>
+      <div class="bilhete-main">
+        <div class="bilhete-topo">
+          <img src="assets/img/logo-gold.png" alt="Estação Baroneza" width="288" height="205">
+          <span class="eyebrow">Bilhete de visita</span>
+        </div>
+        <h3>Para onde vamos?</h3>
+        <div class="campos" style="margin-top:1.1rem">
+          <div class="campo full">
+            <label>Tipo de evento</label>
+            <div class="chips" role="radiogroup" aria-label="Tipo de evento">
+              <input type="radio" name="tipo" id="t1" value="Casamento" checked><label for="t1">Casamento</label>
+              <input type="radio" name="tipo" id="t2" value="15 anos"><label for="t2">15 anos</label>
+              <input type="radio" name="tipo" id="t3" value="Corporativo"><label for="t3">Corporativo</label>
+              <input type="radio" name="tipo" id="t4" value="Aniversário"><label for="t4">Aniversário</label>
+            </div>
+          </div>
+          <div class="campo"><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></div>
+          <div class="campo"><label for="data">Data desejada</label><input id="data" name="data" type="month"></div>
+          <div class="campo full"><label for="conv">Número de convidados</label>
+            <select id="conv" name="conv"><option>Até 100</option><option selected>100 a 200</option><option>200 a 400</option><option>Mais de 400</option><option>Ainda não sei</option></select>
+          </div>
+        </div>
+        <button class="btn" type="submit">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>
+          Enviar bilhete pelo WhatsApp</button>
+      </div>
+      <div class="canhoto" aria-hidden="true">
+        <span class="eyebrow">Salto · SP</span>
+        <div class="barras"></div>
+        <span class="cod">EB-001</span>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <img src="assets/img/logo-light.png" alt="Estação Baroneza, Espaço de Eventos" width="288" height="205" loading="lazy">
+    <nav aria-label="Links do rodapé">
+      <a href="#espaco">O espaço</a><a href="#eventos">Eventos</a><a href="#estrutura">Estrutura</a><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a>
+      <a href="https://www.instagram.com/estacaobaronezaeventos/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <p class="base">© <span id="ano"></span> Estação Baroneza · Espaço para Eventos · Salto/SP</p>
+  </div>
+</footer>
+
+<a class="wpp" href="https://wa.me/5511911212267?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>
+</a>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="lb-btn lb-x" id="lbx" aria-label="Fechar">✕</button>
+  <button class="lb-btn lb-p" id="lbp" aria-label="Foto anterior">‹</button>
+  <img id="lbimg" alt="">
+  <button class="lb-btn lb-n" id="lbn" aria-label="Próxima foto">›</button>
+</div>
+
+<script>
+(()=>{
+const WPP='5511911212267';
+const wa=t=>`https://wa.me/${WPP}?text=${encodeURIComponent(t)}`;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('ano').textContent=new Date().getFullYear();
+
+// nav
+const nav=document.getElementById('nav'),hero=document.getElementById('hero');let ly=scrollY;
+function ns(){const y=scrollY;nav.classList.toggle('solid',y>60);nav.classList.toggle('hide',y>ly&&y>hero.offsetHeight&&!nav.classList.contains('open'));ly=y}
+addEventListener('scroll',ns,{passive:true});ns();
+const burger=document.getElementById('burger');
+burger.addEventListener('click',()=>{const o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''});
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');burger.setAttribute('aria-expanded',false);document.body.style.overflow=''}));
+
+// painel flip
+const palavras=['CASAMENTO','15 ANOS','CORPORATIVO','ANIVERSARIO'];
+const N=11,flip=document.getElementById('flip');
+const tiles=[...Array(N)].map(()=>{const s=document.createElement('span');flip.appendChild(s);return s});
+let iw=0;
+function mostra(w){const p=w.padEnd(N,' ');flip.setAttribute('aria-label',w);
+  tiles.forEach((t,i)=>{const c=p[i];if(t.textContent===c)return;
+    if(reduce){t.textContent=c;return}
+    setTimeout(()=>{t.classList.remove('vira');void t.offsetWidth;t.classList.add('vira');setTimeout(()=>t.textContent=c,150)},i*55)})}
+mostra(palavras[0]);
+setInterval(()=>{iw=(iw+1)%palavras.length;mostra(palavras[iw])},3200);
+
+// cards -> whatsapp
+document.querySelectorAll('[data-wpp]').forEach(a=>{a.href=wa(a.dataset.wpp);a.target='_blank';a.rel='noopener'});
+
+// bilhete
+document.getElementById('bilhete').addEventListener('submit',e=>{e.preventDefault();
+  const f=e.target,tipo=f.tipo.value,nome=f.nome.value.trim(),d=f.data.value,conv=f.conv.value;
+  let data='';if(d){const[y,m]=d.split('-');data=new Date(y,m-1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'})}
+  const msg=`Olá! ${nome?'Meu nome é '+nome+'. ':''}Vim pelo site e gostaria de agendar uma visita na Estação Baroneza.\n\n• Evento: ${tipo}\n• Data desejada: ${data||'a definir'}\n• Convidados: ${conv}`;
+  window.open(wa(msg),'_blank','noopener')});
+
+// revelar
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.parentElement.classList.contains('cards')||el.parentElement.classList.contains('inclusos')?(i%4)*90:0)+'ms';io.observe(el)});
+
+// lightbox
+const imgs=[...document.querySelectorAll('#masonry img')],lb=document.getElementById('lb'),lbi=document.getElementById('lbimg');let ci=0,last;
+const abre=i=>{ci=(i+imgs.length)%imgs.length;lbi.src=imgs[ci].src;lbi.alt=imgs[ci].alt;lb.classList.add('on');document.getElementById('lbx').focus()};
+const fecha=()=>{lb.classList.remove('on');last&&last.focus()};
+imgs.forEach((im,i)=>im.parentElement.addEventListener('click',()=>{last=im.parentElement;abre(i)}));
+document.getElementById('lbx').onclick=fecha;
+document.getElementById('lbp').onclick=()=>abre(ci-1);
+document.getElementById('lbn').onclick=()=>abre(ci+1);
+lb.addEventListener('click',e=>{if(e.target===lb)fecha()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')fecha();if(e.key==='ArrowLeft')abre(ci-1);if(e.key==='ArrowRight')abre(ci+1)});
+})();
+</script>
+</body>
+</html>
